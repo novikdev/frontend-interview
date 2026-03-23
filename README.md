@@ -1,73 +1,25 @@
-# React + TypeScript + Vite
+# Frontend Developer Test Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The test assignment consists of several tasks. Estimated completion time is 2 hours.
 
-Currently, two official plugins are available:
+### Task 1
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+When navigating from the main page via the "Create Order" link, a "Loading..." message should be displayed, but it is not.
+Fix this bug.
 
-## React Compiler
+### Task 2
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+On the order creation page, changing the address triggers multiple price calculation requests. This creates unnecessary server load and this behavior needs to be changed.
 
-## Expanding the ESLint configuration
+### Task 3
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+With slow/unstable internet, server responses may arrive in the wrong order. Fix the code so that the order price data is taken only from the response to the latest request.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Task 4 (skip this if you know how to do layout)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+There is a Figma mockup at https://www.figma.com/file/NHg8jNvgqEM15XMUI24aXh/Frontend-Interview?node-id=6%3A0.
+Add the following functionality according to the mockup:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Redesign the "Create Order" button. Replace the link on the main page with the same button.
+- Add the ability to add delivery points.
+- Add the ability to remove any point, but the order must have at least two points.
