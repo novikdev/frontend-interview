@@ -22,7 +22,10 @@ const orderFormSlice = createSlice({
   name: 'orderForm',
   initialState,
   reducers: {
-    addressChange(state, action: PayloadAction<{ sequence: number; address: string }>) {
+    addressChange(
+      state,
+      action: PayloadAction<{ sequence: number; address: string }>,
+    ) {
       const { sequence, address } = action.payload;
       state.points[sequence].address = address;
     },
@@ -42,6 +45,11 @@ const orderFormSlice = createSlice({
   },
 });
 
-export const { addressChange, calculateRequested, calculateSuccess, createRequested, createSuccess } =
-  orderFormSlice.actions;
+export const {
+  addressChange,
+  calculateRequested,
+  calculateSuccess,
+  createRequested,
+  createSuccess,
+} = orderFormSlice.actions;
 export default orderFormSlice.reducer;

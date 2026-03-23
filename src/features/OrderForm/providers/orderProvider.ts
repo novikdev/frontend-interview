@@ -18,7 +18,9 @@ type OrderResponse = {
 let nonce = 0;
 let lastPrice = 0;
 
-const calculateOrder = async (request: OrderRequest): Promise<OrderResponse> => {
+const calculateOrder = async (
+  request: OrderRequest,
+): Promise<OrderResponse> => {
   const localNonce = nonce++;
   lastPrice = Math.ceil(Math.random() * 400 + 100);
   const localPrice = lastPrice;

@@ -1,6 +1,6 @@
-import { configureStore } from "@reduxjs/toolkit";
-import orderFormReducer from "./orderFormSlice";
-import calculateMiddleware from "./orderFormMiddleware";
+import { configureStore } from '@reduxjs/toolkit';
+import orderFormReducer from './orderFormSlice';
+import calculateMiddleware from './orderFormMiddleware';
 
 export const createOrderFormStore = () =>
   configureStore({

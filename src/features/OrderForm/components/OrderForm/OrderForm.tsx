@@ -2,7 +2,11 @@ import type React from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import Point from '../Point/Point';
 import styles from './OrderForm.module.css';
-import { type OrderFormState, createRequested, createSuccess } from '../../store/orderFormSlice';
+import {
+  type OrderFormState,
+  createRequested,
+  createSuccess,
+} from '../../store/orderFormSlice';
 import { createOrder } from '../../providers/orderProvider';
 
 const OrderForm: React.FC = () => {
